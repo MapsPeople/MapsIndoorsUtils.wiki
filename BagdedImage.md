@@ -3,7 +3,7 @@
 Image helper class that can render a badge on top of another image.
 
 ``` swift
-public class BagdedImage
+@objcMembers public class BagdedImage
 ```
 
 ## Methods

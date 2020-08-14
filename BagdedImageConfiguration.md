@@ -3,7 +3,7 @@
 Badge image configuration model.
 
 ``` swift
-public class BagdedImageConfiguration
+@objcMembers public class BagdedImageConfiguration
 ```
 
 ## Initializers
