@@ -2,7 +2,7 @@
 <summary>Types</summary>
 
   - [BagdePosition](./BagdePosition)
-  - [BagdedImage](./BagdedImage)
-  - [BagdedImageConfiguration](./BagdedImageConfiguration)
+  - [BagdedIcon](./BagdedIcon)
+  - [BagdedIconConfiguration](./BagdedIconConfiguration)
 
 </details>

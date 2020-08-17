@@ -3,7 +3,19 @@
 Badge position model. Use the static getters to get positions for top right, top left, bottom left and bottom right.
 
 ``` swift
-@objcMembers public class BagdePosition
+@objcMembers public class BagdePosition:​ NSObject
+```
+
+## Inheritance
+
+`NSObject`
+
+## Initializers
+
+### `init(x:​y:​)`
+
+``` swift
+@objc public init(x:​ CGFloat, y:​ CGFloat)
 ```
 
 ## Properties
