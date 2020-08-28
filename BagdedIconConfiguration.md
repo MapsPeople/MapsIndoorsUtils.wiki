@@ -22,8 +22,8 @@ public init(originalIcon:​ UIImage, badgeText:​ String)
 
 #### Parameters
 
-  - originalIcon:​ - originalIcon:​ The original icon image on which a badge must be added.
-  - badgeText:​ - badgeText:​ The badge text string.
+  - originalIcon:​ The original icon image on which a badge must be added.
+  - badgeText:​ The badge text string.
 
 ## Properties
 

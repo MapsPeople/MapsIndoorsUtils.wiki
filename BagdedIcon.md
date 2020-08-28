@@ -22,7 +22,7 @@ public static func bagdedIcon(config:​ BagdedIconConfiguration) -> UIImage?
 
 #### Parameters
 
-  - config:​ - config:​ The configuration to use for the badge.
+  - config:​ The configuration to use for the badge.
 
 #### Returns
 
